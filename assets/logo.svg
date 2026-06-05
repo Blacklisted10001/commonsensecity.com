@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
+  <title id="title">CommonSenseCity.com placeholder logo</title>
+  <desc id="desc">A simple teal city mark for CommonSenseCity.com.</desc>
+  <rect width="160" height="160" rx="20" fill="#0f766e"/>
+  <path d="M36 118h88" stroke="#ffffff" stroke-width="10" stroke-linecap="round"/>
+  <path d="M46 104V68h22v36" fill="none" stroke="#ffffff" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M78 104V48h28v56" fill="none" stroke="#ffffff" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M52 42h56" stroke="#f7d060" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="80" cy="24" r="8" fill="#f7d060"/>
+</svg>

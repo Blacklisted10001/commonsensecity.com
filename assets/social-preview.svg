@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">CommonSenseCity.com social preview</title>
+  <desc id="desc">A clean social sharing preview for CommonSenseCity.com.</desc>
+  <rect width="1200" height="630" fill="#fbfaf7"/>
+  <rect x="72" y="72" width="1056" height="486" rx="8" fill="#ffffff" stroke="#dfe7e3" stroke-width="3"/>
+  <rect x="72" y="72" width="1056" height="16" fill="#0f766e"/>
+  <rect x="112" y="128" width="88" height="88" rx="12" fill="#0f766e"/>
+  <path d="M132 186h44" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/>
+  <path d="M140 176v-28h14v28" fill="none" stroke="#ffffff" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M162 176v-42h18v42" fill="none" stroke="#ffffff" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M141 128h38" stroke="#f7d060" stroke-width="7" stroke-linecap="round"/>
+  <text x="226" y="158" fill="#0f766e" font-family="Arial, sans-serif" font-size="28" font-weight="800" letter-spacing="2">QUOTE OF THE DAY</text>
+  <text x="112" y="290" fill="#18211f" font-family="Georgia, serif" font-size="68" font-weight="700">A daily dose of</text>
+  <text x="112" y="372" fill="#18211f" font-family="Georgia, serif" font-size="68" font-weight="700">practical wisdom.</text>
+  <text x="112" y="462" fill="#5e6a66" font-family="Arial, sans-serif" font-size="34">CommonSenseCity.com</text>
+</svg>
