@@ -2,7 +2,7 @@
   "use strict";
 
   // Replace this with your GA4 Measurement ID, for example: G-ABC123DEF4.
-  const measurementId = "G-XXXXXXXXXX";
+  const measurementId = "G-LVDKLSSZ85";
   const isConfigured = measurementId && measurementId !== "G-XXXXXXXXXX";
 
   document.documentElement.dataset.metricsReady = "true";
