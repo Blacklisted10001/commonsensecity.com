@@ -92,11 +92,13 @@
     }
 
     if (platform === "copy") {
+      trackQuoteShare("copy");
       copyLink(shareText + " " + pageUrl);
       return;
     }
 
     if (shareUrl) {
+      trackQuoteShare(platform);
       window.open(shareUrl, "_blank", "noopener,noreferrer,width=720,height=560");
     }
   }
@@ -134,5 +136,16 @@
     setTimeout(function () {
       copyStatus.textContent = "";
     }, 3000);
+  }
+
+  function trackQuoteShare(platform) {
+    if (typeof window.trackSiteEvent !== "function") {
+      return;
+    }
+
+    window.trackSiteEvent("share_quote", {
+      share_platform: platform,
+      quote_source: selectedQuote.source || "Common Sense City"
+    });
   }
 })();

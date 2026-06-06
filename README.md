@@ -10,6 +10,7 @@ A single-page static quote-of-the-day website built with plain HTML, CSS, and va
 - `404.html` - custom not-found page
 - `robots.txt` - crawler instructions
 - `sitemap.xml` - sitemap for search engines
+- `common.js` - GA4 setup and click tracking
 - `assets/logo.png` - current logo image
 - `assets/logo.svg` - temporary logo placeholder kept as a fallback/reference
 - `assets/favicon.svg` - temporary favicon placeholder
@@ -27,6 +28,20 @@ The site currently uses `assets/logo.png`. To replace it later:
 ## Test Locally
 
 Open `index.html` directly in your browser. The daily quote, sharing buttons, responsive layout, and 404 page do not require Node.js or any build tools.
+
+## Add Google Analytics 4
+
+1. Go to [Google Analytics](https://analytics.google.com/).
+2. Create or select an account.
+3. Create a new **GA4 property** for `CommonSenseCity.com`.
+4. Add a **Web** data stream.
+5. Enter `https://commonsensecity.com` as the website URL.
+6. Copy the **Measurement ID**. It starts with `G-`.
+7. Open `common.js`.
+8. Replace `G-XXXXXXXXXX` with your real Measurement ID.
+9. Commit and upload the updated file to GitHub.
+
+The `common.js` file is already included on `index.html` and `404.html`. It tracks page views through GA4 and sends click events for links, buttons, share buttons, and the copy-link action.
 
 ## Deploy With Hostinger Or Bluehost File Manager
 
